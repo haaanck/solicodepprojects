@@ -1,4 +1,3 @@
-
 function calculerSurface(longueur, largeur) {
     return longueur * largeur;
 }
@@ -7,11 +6,9 @@ function estGrand(surface) {
     return surface >= 100;
 }
 
-
 let surfacePiece = calculerSurface(12, 10);
-let grandePiece = estGrand(surfacePiece);
+let grande = estGrand(surfacePiece);
+console.log("Surface : " + surfacePiece + " m²");
+console.log("Grande pièce : " + grande);
 
-console.log("Surface calculée : " + surfacePiece + " m²");
-console.log("Grande pièce : " + grandePiece);
-
-
+// Bilan personnel (à rédiger avec vos mots) :
