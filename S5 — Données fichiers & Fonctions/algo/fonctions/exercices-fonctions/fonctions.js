@@ -11,4 +11,3 @@ let grande = estGrand(surfacePiece);
 console.log("Surface : " + surfacePiece + " m²");
 console.log("Grande pièce : " + grande);
 
-// Bilan personnel (à rédiger avec vos mots) :

@@ -6,4 +6,4 @@ function afficherBienvenue() {
 afficherBienvenue();
 afficherBienvenue();
 
-// Bilan personnel (à rédiger avec vos mots) :
+

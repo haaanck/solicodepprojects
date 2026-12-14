@@ -25,4 +25,4 @@ let moyenne = calculerMoyenne(notes);
 let meilleure = trouverMaximum(notes);
 console.log("Moyenne : " + moyenne + " | Note maximale : " + meilleure);
 
-// Bilan personnel (à rédiger avec vos mots) :
+

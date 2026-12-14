@@ -10,4 +10,4 @@ function afficherDemarrage() {
 afficherDemarrage();
 afficherFin();
 
-// Bilan personnel (à rédiger avec vos mots) :
+
